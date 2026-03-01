@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OOP in JavaScript — Simple Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>📚 OOP in JavaScript</h1>
+    <p>Bilkul simple language mein — Noob bhi samjhe ✌️</p>
+    <div class="prog-wrap">
+      <div class="prog-bar" id="prog-bar"></div>
+    </div>
+    <span id="prog-text">0 / 0 done</span>
+  </header>
+
+  <div class="search-row">
+    <input id="search" type="text" placeholder="🔍  Kuch bhi search karo..."/>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <main id="main"></main>
+
+  <!-- POPUP -->
+  <div class="overlay" id="overlay">
+    <div class="popup" id="popup">
+
+      <button class="x-btn" id="x-btn">✕</button>
+      <span class="ptag" id="ptag"></span>
+      <h2 id="pq"></h2>
+
+      <div class="psec">
+        <div class="plabel">🧠 Simple Explanation</div>
+        <div class="pbox pbox-blue" id="pexplain"></div>
+      </div>
+
+      <div class="psec">
+        <div class="plabel">🏠 Real Life Mein Samjho</div>
+        <div class="pbox pbox-yellow" id="panalogy"></div>
+      </div>
+
+      <div class="psec">
+        <div class="plabel">📌 Key Points</div>
+        <ul id="ppoints"></ul>
+      </div>
+
+      <div class="psec">
+        <div class="plabel">💻 Code Dekho</div>
+        <div class="code-box">
+          <button class="copybtn" id="copybtn">📋 Copy</button>
+          <pre id="pcode"></pre>
+        </div>
+      </div>
+
+      <div class="psec" id="pgotcha-wrap">
+        <div class="plabel">⚠️ Galti Mat Karna</div>
+        <div class="pbox pbox-red" id="pgotcha"></div>
+      </div>
+
+      <div class="pfooter">
+        <button class="done-btn" id="done-btn">✅ Samajh Aa Gaya!</button>
+        <div class="pnav">
+          <button id="pprev">← Back</button>
+          <button id="pnext">Next →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

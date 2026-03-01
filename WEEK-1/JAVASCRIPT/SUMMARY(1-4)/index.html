@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Interview Revision</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        width: 85%;
+        margin: 40px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+    }
+
+    h2 {
+        margin-top: 30px;
+        color: #34495e;
+        border-left: 5px solid #3498db;
+        padding-left: 10px;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    pre {
+        background: #2c3e50;
+        color: #fff;
+        padding: 15px;
+        border-radius: 8px;
+        overflow-x: auto;
+    }
+
+    .highlight {
+        background: #eaf2ff;
+        padding: 10px;
+        border-radius: 6px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>JavaScript Interview Revision (Lecture 1–4)</h1>
+
+<!-- Q1 -->
+<h2>Q1. What is JavaScript?</h2>
+<p>
+JavaScript is a dynamically typed, single-threaded, interpreted scripting language
+used to build interactive web applications.
+</p>
+
+<!-- Q2 -->
+<h2>Q2. Variable Declaration</h2>
+<pre>
+var a = "ishi";
+let b = 9;
+const c = 10;
+</pre>
+
+<div class="highlight">
+<b>Interview Tip:</b> Prefer <b>let</b> and <b>const</b> in modern JS.
+</div>
+
+<!-- Q3 -->
+<h2>Q3. Difference Between var, let, const</h2>
+<p>
+<b>var</b> → Function scoped, hoisted, can redeclare & reassign.<br>
+<b>let</b> → Block scoped, cannot redeclare, can reassign.<br>
+<b>const</b> → Block scoped, cannot redeclare or reassign.
+</p>
+
+<!-- Q4 -->
+<h2>Q4. Temporal Dead Zone (TDZ)</h2>
+<pre>
+console.log(x);  // ReferenceError
+let x = 5;
+</pre>
+<p>let and const exist in memory but cannot be accessed before initialization.</p>
+
+<!-- Q5 -->
+<h2>Q5. Can const be modified?</h2>
+<pre>
+const num = 10;
+num = 20;  // TypeError
+</pre>
+
+<!-- Q6 -->
+<h2>Q6. Default Value of Uninitialized Variable</h2>
+<pre>
+var x;
+console.log(x); // undefined
+</pre>
+
+<!-- Q7 -->
+<h2>Q7. Primitive Data Types</h2>
+<p>String, Number, Boolean, Undefined, Null, BigInt, Symbol</p>
+
+<!-- Q8 -->
+<h2>Q8. null vs undefined</h2>
+<pre>
+let a;
+console.log(a);  // undefined
+
+let b = null;    // intentional empty value
+</pre>
+
+<!-- Q9 -->
+<h2>Q9. typeof null</h2>
+<pre>
+console.log(typeof null); // "object"
+</pre>
+<p>Historical JavaScript bug.</p>
+
+<!-- Q10 -->
+<h2>Q10. Type Coercion</h2>
+<pre>
+console.log(5 + "10"); // "510"
+console.log("5" - 3);  // 2
+</pre>
+
+<p>
+Implicit → Automatic conversion<br>
+Explicit → Number(), parseInt(), parseFloat()
+</p>
+
+<!-- Q11 -->
+<h2>Q11. == vs ===</h2>
+<pre>
+5 == "5"   // true
+5 === "5"  // false
+</pre>
+
+<div class="highlight">
+Always prefer <b>===</b> in interviews.
+</div>
+
+<!-- Q12 -->
+<h2>Q12. Hoisting</h2>
+<pre>
+console.log(a); // undefined
+var a = 10;
+</pre>
+
+<p>var is hoisted with undefined. let/const are hoisted but in TDZ.</p>
+
+<!-- Q13 -->
+<h2>Q13. Falsy Values</h2>
+<pre>
+false
+0
+""
+null
+undefined
+NaN
+</pre>
+
+<!-- Q14 -->
+<h2>Q14. Conditional Statements</h2>
+<pre>
+if (age > 18) {
+    console.log("Adult");
+} else {
+    console.log("Minor");
+}
+</pre>
+
+<!-- Q15 -->
+<h2>Q15. Loops</h2>
+<pre>
+for (let i = 0; i < 5; i++) {
+    console.log(i);
+}
+
+while (condition) {}
+
+do {} while (condition);
+</pre>
+
+<!-- Q16 -->
+<h2>Q16. break vs continue</h2>
+<p>
+<b>break</b> → stops loop completely.<br>
+<b>continue</b> → skips current iteration.
+</p>
+
+<!-- EXTRA IMPORTANT QUESTIONS -->
+
+<h2>🔥 Extra Important Interview Questions</h2>
+
+<h3>1. What is NaN?</h3>
+<pre>
+typeof NaN  // "number"
+</pre>
+
+<h3>2. What are Truthy Values?</h3>
+<p>Everything except falsy values.</p>
+
+<h3>3. What is Strict Mode?</h3>
+<pre>
+"use strict";
+</pre>
+<p>Prevents accidental global variables.</p>
+
+<h3>4. Is JavaScript Single-threaded?</h3>
+<p>Yes. But uses Event Loop to handle async tasks.</p>
+
+</div>
+
+<script>
+// Simple console confirmation
+console.log("JavaScript Interview Revision Page Loaded Successfully");
+</script>
+
+</body>
+</html>

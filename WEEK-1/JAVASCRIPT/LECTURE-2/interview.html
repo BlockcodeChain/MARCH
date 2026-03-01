@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Lecture 2 - Variables & Data Types</title>
+    <title>JavaScript Interview Q&A - Variables</title>
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 85%;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        pre {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        .img-box {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .img-box img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>JavaScript Interview Q&A</h1>
+
+    <div class="img-box">
+        <img src="a_q_a_interview_preparation_infographic_for_javasc.png" 
+             alt="JavaScript Interview Q&A Overview">
+    </div>
+
+    <!-- Q1 -->
+    <h2>Q1. How do you declare variables in JavaScript?</h2>
+    <pre>
+var a = "ishi";
+let b = 9;
+const c = 10;
+    </pre>
+    <p>We can declare variables using <strong>var</strong>, <strong>let</strong>, and <strong>const</strong>.</p>
+
+    <!-- Q2 -->
+    <h2>Q2. Difference between var, let and const</h2>
+    <p>
+        <strong>var:</strong> Function scoped, hoisted, can redeclare & reassign.<br>
+        <strong>let:</strong> Block scoped, cannot redeclare, can reassign.<br>
+        <strong>const:</strong> Block scoped, cannot redeclare or reassign.
+    </p>
+
+    <!-- Q3 -->
+    <h2>Q3. Can you change const variable?</h2>
+    <p>No. const cannot be reassigned or redeclared. It throws TypeError.</p>
+
+    <!-- Q4 -->
+    <h2>Q4. What happens if you use variable without declaring?</h2>
+    <p>
+        In <strong>let/const</strong> → ReferenceError.<br>
+        In <strong>var</strong> → undefined (if accessed before initialization due to hoisting).
+    </p>
+
+    <!-- Q5 -->
+    <h2>Q5. Default value of uninitialized variable?</h2>
+    <p><strong>undefined</strong></p>
+
+    <!-- Q6 -->
+    <h2>Q6. Primitive Data Types?</h2>
+    <p>
+        String, Number, Boolean, Undefined, Null, BigInt, Symbol.
+    </p>
+
+    <!-- Q7 -->
+    <h2>Q7. Difference between null and undefined</h2>
+    <p>
+        <strong>undefined:</strong> Variable declared but not assigned.<br>
+        <strong>null:</strong> Intentionally assigned empty value.
+    </p>
+
+    <!-- Q8 -->
+    <h2>Q8. JS is statically typed or dynamically typed?</h2>
+    <p>JavaScript is a <strong>dynamically typed language</strong>.</p>
+
+    <!-- Q9 -->
+    <h2>Q9. Type of null?</h2>
+    <pre>
+typeof null // "object"
+    </pre>
+    <p>This is a historical bug in JavaScript.</p>
+
+    <!-- Q10 -->
+    <h2>Q10. What happens when number + string?</h2>
+    <pre>
+5 + "10"  // "510"
+    </pre>
+    <p>Result is string due to type coercion.</p>
+
+    <!-- Q11 -->
+    <h2>Q11. What is Type Coercion?</h2>
+    <p>
+        Automatic or manual conversion of one data type to another.
+    </p>
+    <p>
+        Implicit → Automatic conversion<br>
+        Explicit → Manual conversion
+    </p>
+
+    <!-- Q12 -->
+    <h2>Q12. Convert string to number?</h2>
+    <pre>
+Number("10")
+parseInt("10")
+parseFloat("10.5")
+    </pre>
+
+    <!-- Q13 -->
+    <h2>Q13. What is result of "5" - 3 ?</h2>
+    <pre>
+"5" - 3  // 2
+    </pre>
+    <p>Subtraction converts string to number automatically.</p>
+
+    <!-- Q14 -->
+    <h2>Q14. What is isNaN?</h2>
+    <pre>
+Number.isNaN(value)
+    </pre>
+    <p>Used to check if value is Not-a-Number.</p>
+
+    <!-- Q15 -->
+    <h2>Q15. How to check type of variable?</h2>
+    <pre>
+typeof variableName
+    </pre>
+
+</div>
+
+</body>
+</html>

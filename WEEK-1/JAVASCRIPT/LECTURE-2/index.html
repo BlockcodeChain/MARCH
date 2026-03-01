@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Lecture 2 - Variables & Data Types</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>JavaScript - Lecture 2</h1>
+    <hr>
+
+    <!-- VARIABLES SECTION -->
+    <section>
+        <h2>What is a Variable?</h2>
+        <p>A variable is a container used to store data.</p>
+
+        <img src="https://www.tutorialsteacher.com/Content/images/javascript/javascript-variable.png"
+             alt="Variable Diagram"
+             class="note-img">
+
+        <h3>Types of Variables</h3>
+        <ul>
+            <li><strong>var</strong></li>
+            <li><strong>let</strong></li>
+            <li><strong>const</strong></li>
+        </ul>
+
+        <h3>Difference Between var, let and const</h3>
+        <ul>
+            <li><strong>var</strong> → Function scoped, Hoisted, Can redeclare, Can reassign</li>
+            <li><strong>let</strong> → Block scoped, Cannot redeclare, Can reassign, Temporal Dead Zone</li>
+            <li><strong>const</strong> → Block scoped, Cannot redeclare, Cannot reassign, Must initialize at declaration</li>
+        </ul>
+    </section>
+
+    <!-- DATA TYPES SECTION -->
+    <section>
+        <h2>Data Types</h2>
+
+        <p>JavaScript has two types of data:</p>
+        <ul>
+            <li><strong>Primitive (Stored in Stack)</strong></li>
+            <li><strong>Reference (Stored in Heap)</strong></li>
+        </ul>
+
+        <img src="https://miro.medium.com/v2/resize:fit:1400/1*P0tJdR5kVv1QW0qLrYbO_w.png"
+             alt="Stack vs Heap Diagram"
+             class="note-img">
+
+        <h3>Primitive Data Types (7)</h3>
+        <ul>
+            <li>String</li>
+            <li>Number</li>
+            <li>Boolean</li>
+            <li>Undefined</li>
+            <li>Null</li>
+            <li>BigInt</li>
+            <li>Symbol</li>
+        </ul>
+
+        <h3>Reference Type</h3>
+        <ul>
+            <li>Object
+                <ol>
+                    <li>Array</li>
+                    <li>Function</li>
+                    <li>Object</li>
+                </ol>
+            </li>
+        </ul>
+    </section>
+
+    <!-- EXECUTION CONTEXT SECTION -->
+    <section>
+        <h2>Execution Context</h2>
+
+        <p>
+            When JavaScript runs code, an Execution Context is created.
+            It has two phases:
+        </p>
+
+        <ul>
+            <li>1️⃣ Memory Creation Phase</li>
+            <li>2️⃣ Code Execution Phase</li>
+        </ul>
+
+        <img src="https://miro.medium.com/v2/resize:fit:1400/1*R0K1bT9zQ1ZJk5JH6kzG8A.png"
+             alt="Execution Context Diagram"
+             class="note-img">
+
+        <p><strong>Memory Phase:</strong></p>
+        <ul>
+            <li>var → initialized as undefined</li>
+            <li>let & const → remain in Temporal Dead Zone</li>
+        </ul>
+
+        <p>
+            Every time a function is invoked, a new Execution Context is created.
+            The Call Stack maintains the order (LIFO).
+        </p>
+
+        <h3>Call Stack</h3>
+
+        <img src="https://miro.medium.com/v2/resize:fit:1400/1*6hSx8w9sQ2pX0B4gK7mG1A.png"
+             alt="Call Stack Diagram"
+             class="note-img">
+    </section>
+
+</div>
+
+</body>
+</html>

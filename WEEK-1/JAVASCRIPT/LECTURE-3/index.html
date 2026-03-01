@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Lecture 3 - Operators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>JavaScript - Lecture 3</h1>
+    <hr>
+
+    <!-- INTRO -->
+    <section>
+        <h2>What is an Operator?</h2>
+        <p>
+            An operator is a symbol that performs an operation on operands.
+        </p>
+        <p>
+            Example: <strong>5 + 3</strong> → + is operator, 5 and 3 are operands.
+        </p>
+    </section>
+
+    <!-- ARITHMETIC -->
+    <section>
+        <h2>1️⃣ Arithmetic Operators</h2>
+        <ul>
+            <li>+ (Addition)</li>
+            <li>- (Subtraction)</li>
+            <li>* (Multiplication)</li>
+            <li>/ (Division)</li>
+            <li>% (Modulus)</li>
+            <li>** (Exponentiation)</li>
+        </ul>
+
+        <pre>
+let a = 10;
+let b = 3;
+
+console.log(a + b);  // 13
+console.log(a % b);  // 1
+        </pre>
+    </section>
+
+    <!-- ASSIGNMENT -->
+    <section>
+        <h2>2️⃣ Assignment Operators</h2>
+        <ul>
+            <li>=</li>
+            <li>+=</li>
+            <li>-=</li>
+            <li>*=</li>
+            <li>/=</li>
+        </ul>
+
+        <pre>
+let x = 5;
+x += 2;  // x = 7
+        </pre>
+    </section>
+
+    <!-- COMPARISON -->
+    <section>
+        <h2>3️⃣ Comparison Operators</h2>
+        <ul>
+            <li>== (Loose Equality)</li>
+            <li>=== (Strict Equality)</li>
+            <li>!=</li>
+            <li>!==</li>
+            <li>></li>
+            <li><</li>
+            <li>>=</li>
+            <li><=</li>
+        </ul>
+
+        <pre>
+console.log(5 == "5");   // true
+console.log(5 === "5");  // false
+        </pre>
+
+        <p>
+            <strong>==</strong> checks value only.<br>
+            <strong>===</strong> checks value and data type.
+        </p>
+    </section>
+
+    <!-- LOGICAL -->
+    <section>
+        <h2>4️⃣ Logical Operators</h2>
+        <ul>
+            <li>&& (AND)</li>
+            <li>|| (OR)</li>
+            <li>! (NOT)</li>
+        </ul>
+
+        <pre>
+let age = 20;
+
+if(age > 18 && age < 30){
+    console.log("Eligible");
+}
+        </pre>
+    </section>
+
+    <!-- INCREMENT / DECREMENT -->
+    <section>
+        <h2>5️⃣ Increment & Decrement</h2>
+
+        <pre>
+let n = 5;
+
+n++;  // Post Increment
+++n;  // Pre Increment
+n--;  // Post Decrement
+--n;  // Pre Decrement
+        </pre>
+
+        <p>
+            Pre → value changes first.<br>
+            Post → value changes after execution.
+        </p>
+    </section>
+
+    <!-- TERNARY -->
+    <section>
+        <h2>6️⃣ Ternary Operator</h2>
+
+        <pre>
+let age = 18;
+
+let result = (age >= 18) ? "Adult" : "Minor";
+console.log(result);
+        </pre>
+
+        <p>
+            Syntax: condition ? true_value : false_value
+        </p>
+    </section>
+
+    <!-- TYPE COERCION -->
+    <section>
+        <h2>7️⃣ Type Coercion</h2>
+
+        <pre>
+console.log("5" + 2);  // "52"
+console.log("5" - 2);  // 3
+        </pre>
+
+        <p>
+            JavaScript automatically converts types in some operations.
+        </p>
+    </section>
+
+</div>
+
+</body>
+</html>

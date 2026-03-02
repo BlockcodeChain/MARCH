@@ -1,5 +1,5 @@
 
-# 🔥 SECTION 1: BASICS (Lecture 1–2)
+# 🔥 SECTION 1: BASICS (Lecture 1–2)✅🦊
 
 1. What is JavaScript?
 2. Is JavaScript single-threaded or multi-threaded?
@@ -19,7 +19,7 @@
 
 ---
 
-# 🔥 SECTION 2: OPERATORS
+# 🔥 SECTION 2: OPERATORS✅🦊
 
 16. What are different types of operators in JavaScript?
 17. What is the difference between logical AND (&&) and OR (||)?
@@ -64,7 +64,7 @@
 
 ---
 
-# 🔥 SECTION 4: HOISTING & TDZ (Very Frequently Asked)
+# 🔥 SECTION 4: HOISTING & TDZ (Very Frequently Asked)✅🦊
 
 51. What is hoisting?
 52. Are var, let, const hoisted?
